@@ -1,4 +1,7 @@
-Welcome to the Terrain_Terminators wiki!
+# Welcome to the Terrain_Terminators wiki!
+
+# Ruby on Rails Testing (Rspec)
+
 1. Open your Rails application's Gemfile, which is located in the root directory of your project.
 
 2. Add the following line to your Gemfile within the :test and :development groups (since Factory Bot is typically used in testing and development environments):
