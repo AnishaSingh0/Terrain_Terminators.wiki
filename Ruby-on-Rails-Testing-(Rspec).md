@@ -1,4 +1,4 @@
-## Welcome to the Terrain_Terminators wiki!
+##                                        Welcome to the Terrain_Terminators wiki!
 
 # Ruby on Rails Testing (Rspec)
 
