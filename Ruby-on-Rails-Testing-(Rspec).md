@@ -20,4 +20,5 @@ This will download and install the Factory Bot gem along with any dependencies.
 This command will create a spec/support/factory_bot.rb file if you're using RSpec, or a test/support/factory_bot.rb file if you're using Minitest.
 Once Factory Bot is installed and configured, you can start defining and using factories in your tests.
 
-**N.B:** "Factory Bot is often used in testing environments to create test data for your Rails application, making it easier to write and maintain test cases. It's not a required component of Rails, but it's a valuable tool for testing."
+**N.B:** 
+"Factory Bot is often used in testing environments to create test data for your Rails application, making it easier to write and maintain test cases. It's not a required component of Rails, but it's a valuable tool for testing."
